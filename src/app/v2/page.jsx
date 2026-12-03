@@ -65,7 +65,7 @@ const pillars = [
   // Header now manages its own mobile menu state
   return (
     <>
-      <div className="relative min-h-screen overflow-hidden bg-white text-[#1f1f1f] font-sofia">
+      <div className="relative min-h-screen overflow-hidden bg-white text-[#1f1f1f] font-figtree">
         <div className="absolute inset-0">
           <Image
             src="/images/v2/bg-1.png"
@@ -340,7 +340,7 @@ const pillars = [
       <div className="max-w-6xl mx-auto px-6 text-start">
         
         {/* Heading */}
-        <h2 className="text-3xl md:text-3xl font-nomarl text-gray-800 mb-10">
+        <h2 className="text-3xl md:text-3xl font-normal text-gray-800 mb-10">
           Trusted by the best creative teams and companies globally
         </h2>
 

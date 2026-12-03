@@ -51,17 +51,28 @@ module.exports = {
   			}
   		},
   		fontFamily: {
-  			sofia: [
-  				'Sofia Pro',
+  			sans: [
+  				'var(--font-figtree)',
+  				'ui-sans-serif',
+  				'system-ui',
+  				'sans-serif'
+  			],
+  			figtree: [
+  				'var(--font-figtree)',
+  				'sans-serif'
+  			],
+  			display: [
+  				'var(--font-figtree)',
   				'sans-serif'
   			]
   		},
   		fontWeight: {
-  			ultralight: 200,
   			light: 300,
+  			normal: 400,
   			medium: 500,
   			semibold: 600,
   			bold: 700,
+  			extrabold: 800,
   			black: 900
   		},
   		borderRadius: {

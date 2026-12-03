@@ -41,7 +41,7 @@ function DesktopNavDropdown({ label, groupClass, children }) {
   return (
     <li className={`relative ${groupClass}`}>
       <button className="flex items-center gap-[4px] focus:outline-none">
-        <span className={`text-[15px] h-[22px] inline-block overflow-y-hidden relative cursor-pointer`}>
+        <span className={`text-[15px] leading-[22px] h-[22px] inline-block overflow-y-hidden relative cursor-pointer`}>
           <div className={`transition-all ease-[cubic-bezier(0.16,1,0.3,1)] duration-500 opacity-70 group-hover/${groupClass.replace("group/", "")}:translate-y-[-100%]`}>
             {label}
           </div>
@@ -95,7 +95,7 @@ function ResponsiveNavbar() {
               {/* Services dropdown */}
               <li className="relative group/services">
                 <button className="flex items-center gap-[4px] focus:outline-none">
-                  <span className="text-[15px] h-[22px] inline-block overflow-y-hidden relative cursor-pointer">
+                  <span className="text-[15px] leading-[22px] h-[22px] inline-block overflow-y-hidden relative cursor-pointer">
                     <div className="group-hover/services:translate-y-[-100%] transition-all ease-[cubic-bezier(0.16,1,0.3,1)] duration-500 opacity-70">Services</div>
                     <div className="group-hover/services:translate-y-[-100%] transition-all ease-[cubic-bezier(0.16,1,0.3,1)] duration-500">Services</div>
                   </span>
@@ -123,7 +123,7 @@ function ResponsiveNavbar() {
               {/* Industries dropdown */}
               <li className="relative group/industries">
                 <button className="flex items-center gap-[4px] focus:outline-none">
-                  <span className="text-[15px] h-[22px] inline-block overflow-y-hidden relative cursor-pointer">
+                  <span className="text-[15px] leading-[22px] h-[22px] inline-block overflow-y-hidden relative cursor-pointer">
                     <div className="group-hover/industries:translate-y-[-100%] transition-all ease-[cubic-bezier(0.16,1,0.3,1)] duration-500 opacity-70">Industries</div>
                     <div className="group-hover/industries:translate-y-[-100%] transition-all ease-[cubic-bezier(0.16,1,0.3,1)] duration-500">Industries</div>
                   </span>
@@ -168,7 +168,7 @@ function ResponsiveNavbar() {
               {navLinks.map((link, index) => (
                 <li key={index}>
                   <Link href={link.target} className="flex items-center">
-                    <span className="group text-[15px] h-[22px] inline-block overflow-y-hidden relative cursor-pointer">
+                    <span className="group text-[15px] leading-[22px] h-[22px] inline-block overflow-y-hidden relative cursor-pointer">
                       <div className="group-hover:translate-y-[-100%] transition-all ease-[cubic-bezier(0.16,1,0.3,1)] duration-500 opacity-70">{link.name}</div>
                       <div className="group-hover:translate-y-[-100%] transition-all ease-[cubic-bezier(0.16,1,0.3,1)] duration-500">{link.name}</div>
                     </span>

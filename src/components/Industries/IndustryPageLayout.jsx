@@ -39,10 +39,10 @@ export function IndustryHero({ eyebrow, headline, subtext, ctaLabel = "Discuss y
       <div className="mx-auto max-w-7xl px-8 lg:px-10 w-full">
         <motion.div className="text-center" variants={slideUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
           {eyebrow && <p className="text-[#ED5729] font-normal text-base lg:text-lg mb-3 tracking-wide uppercase">{eyebrow}</p>}
-          <h1 className="font-sofia font-medium text-[38px] lg:text-[62px] text-[#212529] leading-tight lg:leading-[76px] tracking-[-1px] pb-3 max-w-5xl mx-auto">
+          <h1 className="font-figtree font-medium text-[38px] lg:text-[62px] text-[#212529] leading-tight lg:leading-[76px] tracking-[-1px] pb-3 max-w-5xl mx-auto">
             {headline}
           </h1>
-          {subtext && <p className="font-sofia font-light text-[#212529] text-[18px] lg:text-[22px] text-center max-w-2xl mx-auto pb-6">{subtext}</p>}
+          {subtext && <p className="font-figtree font-light text-[#212529] text-[18px] lg:text-[22px] text-center max-w-2xl mx-auto pb-6">{subtext}</p>}
           <Link href={ctaHref} target="_blank"><button className="banner-btn">{ctaLabel}</button></Link>
         </motion.div>
       </div>

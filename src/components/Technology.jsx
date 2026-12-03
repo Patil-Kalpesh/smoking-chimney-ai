@@ -21,8 +21,8 @@ export default function Technology() {
                     whileInView="visible"
                     viewport={{ once: true}}
                 >
-                    <h1 className='font-sofia font-medium text-center text-[60px] lg:text-[72px]  leading-[85.21px] lg:pt-[0px] pb-2 tracking-[-1.21px]'>Proactive, Dynamic &  <span className='text-[#ED5729]'>Bold</span>. </h1>
-                    <div className="singleLine"><p className='font-sofia font-light  text-[#212529] text-[26px]  text-center'>Experience trustworthy, innovative solutions that&apos;s ready optimally for the years ahead.</p></div>
+                    <h1 className='font-figtree font-medium text-center text-[60px] lg:text-[72px]  leading-[85.21px] lg:pt-[0px] pb-2 tracking-[-1.21px]'>Proactive, Dynamic &  <span className='text-[#ED5729]'>Bold</span>. </h1>
+                    <div className="singleLine"><p className='font-figtree font-light  text-[#212529] text-[26px]  text-center'>Experience trustworthy, innovative solutions that&apos;s ready optimally for the years ahead.</p></div>
                     <div className='text-center mt-5 lg:mt-6'>
                         <button className='banner-btn'><Link href={'https://cal.com/smokingchimneystudios/free-consultation?layout=mobile'} target="_blank" >Get Amplified!!</Link></button>
                     </div>

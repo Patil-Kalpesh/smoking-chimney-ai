@@ -181,8 +181,8 @@ export default function Solutions() {
                     whileInView="visible"
                     viewport={{ once: true}}
                 >
-                    <h1 className='font-sofia font-medium text-center text-[60px] lg:text-[72px]  leading-[85.21px] lg:pt-[0px] pb-2 tracking-[-1.21px]'>Solutions That Matter, <span className='text-[#ED5729]'>Simplified</span>. </h1>
-                    <div className="singleLine"><p className='font-sofia font-light  text-[#212529] text-[26px]  text-center'>Positive impact while adhering to ethical standards</p></div>
+                    <h1 className='font-figtree font-medium text-center text-[60px] lg:text-[72px]  leading-[85.21px] lg:pt-[0px] pb-2 tracking-[-1.21px]'>Solutions That Matter, <span className='text-[#ED5729]'>Simplified</span>. </h1>
+                    <div className="singleLine"><p className='font-figtree font-light  text-[#212529] text-[26px]  text-center'>Positive impact while adhering to ethical standards</p></div>
                     <div className='text-center mt-5 lg:mt-6'>
                         <button className='banner-btn'><Link href={'https://cal.com/smokingchimneystudios/free-consultation?layout=mobile'} target="_blank" >Get Amplified!!</Link></button>
                     </div>

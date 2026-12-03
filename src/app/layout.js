@@ -1,4 +1,26 @@
+import localFont from "next/font/local";
 import "./globals.css";
+
+const figtree = localFont({
+  src: [
+    { path: "./fonts/Figtree-Light.ttf", weight: "300", style: "normal" },
+    { path: "./fonts/Figtree-LightItalic.ttf", weight: "300", style: "italic" },
+    { path: "./fonts/Figtree-Regular.ttf", weight: "400", style: "normal" },
+    { path: "./fonts/Figtree-Italic.ttf", weight: "400", style: "italic" },
+    { path: "./fonts/Figtree-Medium.ttf", weight: "500", style: "normal" },
+    { path: "./fonts/Figtree-MediumItalic.ttf", weight: "500", style: "italic" },
+    { path: "./fonts/Figtree-SemiBold.ttf", weight: "600", style: "normal" },
+    { path: "./fonts/Figtree-SemiBoldItalic.ttf", weight: "600", style: "italic" },
+    { path: "./fonts/Figtree-Bold.ttf", weight: "700", style: "normal" },
+    { path: "./fonts/Figtree-BoldItalic.ttf", weight: "700", style: "italic" },
+    { path: "./fonts/Figtree-ExtraBold.ttf", weight: "800", style: "normal" },
+    { path: "./fonts/Figtree-ExtraBoldItalic.ttf", weight: "800", style: "italic" },
+    { path: "./fonts/Figtree-Black.ttf", weight: "900", style: "normal" },
+    { path: "./fonts/Figtree-BlackItalic.ttf", weight: "900", style: "italic" },
+  ],
+  variable: "--font-figtree",
+  display: "swap",
+});
 
 export const metadata = {
   title: {
@@ -33,7 +55,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={figtree.variable}>
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="robots" content="index, follow" />
@@ -45,7 +67,7 @@ export default function RootLayout({ children }) {
         <meta property="og:url" content="https://www.smokingchimney.in" />
         <meta property="og:type" content="website" />
       </head>
-      <body className="antialiased bg-white">{children}</body>
+      <body className={`${figtree.className} font-sans antialiased bg-white`}>{children}</body>
     </html>
   );
 }

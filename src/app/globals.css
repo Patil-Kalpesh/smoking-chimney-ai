@@ -14,9 +14,7 @@
   scroll-behavior: smooth;
 }
 body {
-  /* color: var(--foreground); */
-  font-family: 'Sofia Pro' sans-serif;
-  /* font-family: Sofia, Arial, Helvetica, sans-serif; */
+  font-family: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
 }
 .header {
   position: fixed;
@@ -58,90 +56,6 @@ body {
   overflow: hidden;
 }
 
-/* === Font Family */
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProUltraLightItalicAz.otf') format('opentype');
-  font-weight: 200;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProUltraLightAz.otf') format('opentype');
-  font-weight: 200;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProSemiBoldItalicAz.otf') format('opentype');
-  font-weight: 600;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProMediumItalicAz.otf') format('opentype');
-  font-weight: 500;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProMediumAz.otf') format('opentype');
-  font-weight: 500;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProLightItalicAz.otf') format('opentype');
-  font-weight: 300;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProLightAz.otf') format('opentype');
-  font-weight: 300;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProExtraLightItalicAz.otf') format('opentype');
-  font-weight: 100;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProExtraLightAz.otf') format('opentype');
-  font-weight: 100;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProBoldItalicAz.otf') format('opentype');
-  font-weight: 700;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProBoldAz.otf') format('opentype');
-  font-weight: 700;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Sofia Pro';
-  src: url('../app/fonts/SofiaProBlackItalicAz.otf') format('opentype');
-  font-weight: 900;
-  font-style: italic;
-}
 /* hover btn style */
 .btn-lightup {
   @apply rounded-md bg-[#ED5729] text-white px-8 py-1 font-normal border border-transparent;
